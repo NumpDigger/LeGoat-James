@@ -1,0 +1,139 @@
+/* Жалпы реттеу */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0d0d0d; /* Қаралау фон */
+    color: white;
+    /* 'Oswald' тақырыптарға, 'Roboto' қарапайым мәтінге */
+    font-family: 'Roboto', sans-serif;
+    overflow: hidden;
+}
+
+/* Фондағы градиент (Лейкерс түстері) */
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Күлгін және алтын түсті градиент */
+    background: radial-gradient(circle at 75% 25%, rgba(85, 0, 150, 0.4), transparent 40%),
+                radial-gradient(circle at 25% 75%, rgba(255, 191, 0, 0.2), transparent 40%);
+    z-index: -1;
+}
+
+/* Header стилі */
+header {
+    padding: 20px 50px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-family: 'Oswald', sans-serif;
+    font-size: 30px;
+    color: #ffbf00; /* Алтын түс */
+    text-shadow: 0 0 15px rgba(255, 191, 0, 0.8);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family: 'Oswald', sans-serif;
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ffbf00; /* Алтын түске бояу */
+}
+
+/* Негізгі блок (Hero) */
+.hero {
+    display: flex;
+    height: 80vh;
+    align-items: center;
+    justify-content: space-around;
+    padding: 0 100px;
+}
+
+.content {
+    max-width: 550px;
+}
+
+.title {
+    font-family: 'Oswald', sans-serif;
+    font-size: 130px;
+    line-height: 0.8;
+    color: #ffbf00; /* Алтын түс */
+    -webkit-text-stroke: 3px #550096; /* Күлгін контур */
+    margin-bottom: 5px;
+    letter-spacing: 5px;
+}
+
+.subtitle {
+    font-family: 'Oswald', sans-serif;
+    font-size: 40px;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.description {
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    line-height: 1.6;
+    color: #ccc;
+    margin-bottom: 40px;
+}
+
+/* Түйме стилі */
+.btn {
+    background: #550096; /* Күлгін */
+    color: #ffbf00; /* Алтын мәтін */
+    padding: 18px 50px;
+    border: 3px solid #ffbf00; /* Алтын шекара */
+    font-weight: bold;
+    font-size: 1.2em;
+    cursor: pointer;
+    box-shadow: 0 0 25px rgba(255, 191, 0, 0.7);
+    transition: 0.4s;
+}
+
+.btn:hover {
+    background: #ffbf00; /* Фонды алтын ету */
+    color: #550096; /* Мәтінді күлгін ету */
+    transform: translateY(-5px); /* Аздап көтеру */
+}
+
+/* Сурет стилі */
+.image-container img {
+    width: 450px;
+    height: auto;
+    border-radius: 10px;
+    filter: drop-shadow(0 0 40px rgba(85, 0, 150, 0.8)); /* Күлгін көлеңке */
+    animation: pulseGlow 3s ease-in-out infinite;
+}
+
+/* Суреттің "жүрек соғысы" анимациясы */
+@keyframes pulseGlow {
+    0%, 100% { 
+        transform: scale(1);
+        filter: drop-shadow(0 0 40px rgba(85, 0, 150, 0.8));
+    }
+    50% { 
+        transform: scale(1.03);
+        filter: drop-shadow(0 0 60px rgba(255, 191, 0, 0.9)); /* Алтын жарқыл */
+    }
+}
